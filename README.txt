@@ -25,7 +25,7 @@ https://github.com/diegodonoso4-design/evaluacion3
 python app.py
 
 4. Abrir el navegador en:
-127.0.0.1
+127.0.0.1:5000
 
 -----------------
 # Notas técnicas
